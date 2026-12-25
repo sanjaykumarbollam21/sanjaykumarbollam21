@@ -1,76 +1,65 @@
-# Hi, I'm Sanjay Kumar Bollam👋
+# Hi, I'm Sanjay Kumar Bollam 👋
 
-**B.Tech Student | Python Developer | Aspiring Cybersecurity Professional**
+**B.Tech CSE Student | Python Developer | Aspiring Cybersecurity Professional**
 
-I'm a Computer Science student interested in building practical software and understanding how to make applications more secure.
+I'm a Computer Science student interested in software engineering, cybersecurity, and building practical applications.
 
-Currently focusing on:
-- Cybersecurity fundamentals and information security.
-- Operating Systems, Computer Networks, and Linux.
-- Python development and backend engineering.
-- Building and improving real-world projects.
+I'm currently strengthening my foundations in Operating Systems, Computer Networks, Linux, and Python while exploring security-focused engineering.
 
 ## 🚀 Featured Projects
 
 ### 🌉 [OneBridge](https://github.com/sanjaykumarbollam21/OneBridge) — Flagship Project
 
-A cross-device assistant built with Python, FastAPI, Flutter, and Electron.
+A private, cross-device platform connecting Android and Windows through a self-hosted FastAPI hub.
 
-**Key areas:**
-- Device authentication and token revocation.
-- Encrypted file transfers.
-- SHA-256 file integrity verification.
-- Rate limiting and device-pairing protection.
-- Security event logging.
+- Device authentication and pairing.
+- Encrypted file transfers and integrity verification.
+- Cross-device communication and synchronization.
+- Rate limiting, token revocation, and security event logging.
+- Privacy-conscious design.
 
-**Technologies:** Python, FastAPI, Flutter, Electron.
+**Tech:** Python, FastAPI, Flutter, Electron.
 
 ### ⚡ [Skyre](https://github.com/sanjaykumarbollam21/skyre)
 
-An AI-powered coding agent designed to assist with software development through controlled tool execution and human approval workflows.
+A workspace-scoped AI software engineering assistant.
 
-**Key areas:**
 - Human-in-the-loop approval workflows.
-- Workspace isolation and controlled execution.
-- File operations and automated testing.
-- Execution verification and rollback support.
+- Workspace isolation and controlled tool execution.
+- Repository analysis and development planning.
+- Automated verification and rollback support.
 
-**Technologies:** Python, LangGraph, FastAPI, SQLite.
+**Tech:** Python, LangGraph, FastAPI, SQLite.
 
 ### 📚 [StudyBuddy](https://github.com/sanjaykumarbollam21/StudyBuddy)
 
-An AI-assisted learning platform focused on helping students with their learning experience.
+An AI-assisted learning platform combining a Flutter application with a FastAPI backend.
 
-**Technologies:** Flutter, Python, FastAPI, PostgreSQL.
+- AI-powered learning and tutoring features.
+- Document-based learning workflows.
+- Offline persistence for saved learning materials.
 
-### 🛡️ [CompliancePulse AI](https://github.com/sanjaykumarbollam21/Build-To-Ship)
+**Tech:** Flutter, Python, FastAPI, PostgreSQL.
 
-A compliance-focused platform exploring security controls, auditability, and compliance workflows.
+## 🧰 Technologies
 
-**Technologies:** React, TypeScript, Node.js, PostgreSQL.
+- **Languages:** Python, C++, JavaScript, TypeScript
+- **Backend:** FastAPI, Flask, Django, Node.js, Express
+- **Frontend:** React, HTML, CSS
+- **Databases:** SQLite, PostgreSQL, MySQL, MongoDB
+- **Tools & Platforms:** Git, GitHub, Linux, Flutter
 
-## 🧰 Technologies & Tools
+## 🎯 Currently Learning
 
-**Languages:** Python, C++, JavaScript, TypeScript
+- Operating Systems and Computer Networks
+- Linux fundamentals and command-line workflows
+- Cybersecurity concepts and defensive security
+- Network security fundamentals
+- Secure software development
 
-**Backend:** FastAPI, Flask, Django, Node.js, Express
-
-**Frontend:** React, HTML, CSS
-
-**Databases:** SQLite, PostgreSQL, MySQL, MongoDB
-
-**Other Tools:** Git, GitHub, Linux, Flutter
-
-## 🎯 Current Learning Goals
-
-- Strengthening computer science fundamentals.
-- Practicing Linux and networking.
-- Learning cybersecurity concepts and defensive security.
-- Improving Python and software development skills.
-
-## 🤝 Connect With Me
+## 🤝 Connect
 
 - **LinkedIn:** [Sanjay Kumar](https://www.linkedin.com/in/sanjay-kumar-bollam/)
 - **GitHub:** [@sanjaykumarbollam21](https://github.com/sanjaykumarbollam21)
 
-I'm always interested in learning, building projects, and connecting with people in technology and cybersecurity.
+Always learning, building, and exploring how technology can be made more useful and secure.
