@@ -72,6 +72,5 @@ A compliance-focused platform exploring security controls, auditability, and com
 
 - **LinkedIn:** [Sanjay Kumar](https://www.linkedin.com/in/sanjay-kumar-bollam/)
 - **GitHub:** [@sanjaykumarbollam21](https://github.com/sanjaykumarbollam21)
-- **Email**: sanjaykumarbollam21@gmail.com
 
 I'm always interested in learning, building projects, and connecting with people in technology and cybersecurity.
